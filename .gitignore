@@ -4,5 +4,7 @@
 
 hardware/.history/
 hardware/*-backups/
+hardware/fp-lib-table
 *.kicad_prl
 *.kicad_pro-bak
+*.kicad*.lck
