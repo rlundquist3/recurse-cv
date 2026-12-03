@@ -16387,8 +16387,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "API-to-CV v0.1, Dec. 2026\nRiley Lundquist"
-		(at 92.5 35.25 0)
+	(gr_text "API-to-CV\nv0.1, Dec. 2026\nRiley Lundquist"
+		(at 92.5 36.975 0)
 		(layer "F.SilkS")
 		(uuid "466e16b2-a0f1-4a9e-ae64-234ec888c43e")
 		(effects
@@ -16543,8 +16543,8 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "API-to-CV v0.1, Dec. 2026\nRiley Lundquist"
-		(at 92.55 35.325 0)
+	(gr_text "API-to-CV\nv0.1, Dec. 2026\nRiley Lundquist"
+		(at 92.55 37.05 0)
 		(layer "B.SilkS")
 		(uuid "40c3a7f7-ed1b-4e4e-abb4-d19dad079f9d")
 		(effects
