@@ -78,12 +78,12 @@
       ],
       "drc_exclusions": [
         [
-          "items_not_allowed|142050000|55325900|74c2a5a9-9d4c-4aa2-a856-da87993c1aa4|00000000-0000-0000-0000-000000000000",
-          "Both pad and keepout area are part of Pico 2W board"
+          "items_not_allowed|142050000|61225900|74c2a5a9-9d4c-4aa2-a856-da87993c1aa4|00000000-0000-0000-0000-000000000000",
+          "Pad and keepout area are part of same board"
         ],
         [
-          "items_not_allowed|142050000|74705900|63a229be-93f3-4869-820e-a5ef49fe4f33|00000000-0000-0000-0000-000000000000",
-          "Both pad and keepout area are part of Pico 2W board"
+          "items_not_allowed|142050000|80605900|63a229be-93f3-4869-820e-a5ef49fe4f33|00000000-0000-0000-0000-000000000000",
+          "Pad and keepout area are part of same board"
         ]
       ],
       "meta": {
